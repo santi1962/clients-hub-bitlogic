@@ -100,11 +100,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         rel: "icon",
         type: "image/svg+xml",
-        href: BRAND.assets.favicon.replace(/\.ico$/, ".svg"),
+        href: BRAND.assets.favicon.replace(/\.ico$/, ".svg?v=cgs"),
       },
       {
         rel: "icon",
-        href: BRAND.assets.favicon,
+        href: `${BRAND.assets.favicon}?v=cgs`,
         sizes: "any",
       },
     ],
