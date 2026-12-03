@@ -81,10 +81,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: BRAND.appName },
       {
         name: "description",
-        content: "Panel SaaS para gestión de clientes, hosting y cobranza de Bitlogic.",
+        content: "Panel SaaS para gestión de clientes, hosting y cobranza de CGSolutions.",
       },
-      { name: "author", content: "Bitlogic" },
-      { property: "og:title", content: "Bitlogic Client Portal" },
+      { name: "author", content: "CGSolutions" },
+      { property: "og:title", content: "CGSolutions Client Portal" },
       {
         property: "og:description",
         content: "Panel SaaS para gestión de clientes, hosting y cobranza.",

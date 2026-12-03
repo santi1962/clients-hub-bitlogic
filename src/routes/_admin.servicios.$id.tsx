@@ -78,7 +78,7 @@ import {
 import { Textarea } from "@/components/ui/textarea";
 
 export const Route = createFileRoute("/_admin/servicios/$id")({
-  head: () => ({ meta: [{ title: "Servicio — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Servicio — CGSolutions" }] }),
   component: ServiceDetail,
   notFoundComponent: () => <div className="p-8">Servicio no encontrado.</div>,
 });

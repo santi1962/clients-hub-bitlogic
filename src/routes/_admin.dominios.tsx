@@ -36,7 +36,7 @@ import { useState } from "react";
 import type { MappedDomain } from "@/lib/api-mappers";
 
 export const Route = createFileRoute("/_admin/dominios")({
-  head: () => ({ meta: [{ title: "Dominios — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Dominios — CGSolutions" }] }),
   component: DominiosPage,
 });
 

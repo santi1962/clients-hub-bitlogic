@@ -117,7 +117,7 @@ export function SetupCompany() {
               name="companyName"
               value={formData.companyName}
               onChange={handleChange}
-              placeholder="ej. Bitlogic S.R.L."
+              placeholder="ej. CGSolutions"
             />
           </div>
 
@@ -129,7 +129,7 @@ export function SetupCompany() {
               type="email"
               value={formData.contactEmail}
               onChange={handleChange}
-              placeholder="ej. contacto@bitlogic.com"
+              placeholder="ej. contacto@cgsolutionsdev.com"
             />
           </div>
 

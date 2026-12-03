@@ -27,7 +27,7 @@ import {
 } from "@/lib/queries";
 
 export const Route = createFileRoute("/_admin/configuracion")({
-  head: () => ({ meta: [{ title: "Configuración — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Configuración — CGSolutions" }] }),
   component: SettingsPage,
 });
 

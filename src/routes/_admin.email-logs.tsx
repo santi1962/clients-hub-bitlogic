@@ -26,7 +26,7 @@ import { formatDate } from "@/lib/format";
 import { emailApi } from "@/lib/api-client";
 
 export const Route = createFileRoute("/_admin/email-logs")({
-  head: () => ({ meta: [{ title: "Logs de Email — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Logs de Email — CGSolutions" }] }),
   component: EmailLogsPage,
 });
 

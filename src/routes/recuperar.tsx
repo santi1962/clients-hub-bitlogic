@@ -7,7 +7,7 @@ import { Label } from "@/components/ui/label";
 import { authApi } from "@/lib/api-client";
 
 export const Route = createFileRoute("/recuperar")({
-  head: () => ({ meta: [{ title: "Recuperar contraseña — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Recuperar contraseña — CGSolutions" }] }),
   component: RecoverPage,
 });
 
@@ -49,7 +49,7 @@ function RecoverPage() {
             <Zap className="h-5 w-5" />
           </div>
           <div className="leading-tight">
-            <div className="text-sm font-semibold tracking-tight">Bitlogic</div>
+            <div className="text-sm font-semibold tracking-tight">CGSolutions</div>
             <div className="text-[10px] uppercase tracking-widest text-muted-foreground">
               Recuperar acceso
             </div>

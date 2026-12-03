@@ -19,7 +19,7 @@ import { usePlans, useUpdatePlan, useCreatePlan, useDeletePlan } from "@/lib/que
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/_admin/planes")({
-  head: () => ({ meta: [{ title: "Planes — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Planes — CGSolutions" }] }),
   component: PlansPage,
 });
 

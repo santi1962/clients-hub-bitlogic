@@ -13,7 +13,7 @@ import { toast } from "sonner";
 import { KeyRound, User, Mail, Phone, Bell, Loader2 } from "lucide-react";
 
 export const Route = createFileRoute("/_admin/perfil")({
-  head: () => ({ meta: [{ title: "Mi perfil — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Mi perfil — CGSolutions" }] }),
   component: ProfilePage,
 });
 

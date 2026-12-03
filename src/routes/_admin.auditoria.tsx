@@ -27,7 +27,7 @@ import { formatDate } from "@/lib/format";
 import { request } from "@/lib/api-client";
 
 export const Route = createFileRoute("/_admin/auditoria")({
-  head: () => ({ meta: [{ title: "Auditoría — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Auditoría — CGSolutions" }] }),
   component: AuditoriaPage,
 });
 

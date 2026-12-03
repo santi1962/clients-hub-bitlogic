@@ -40,7 +40,7 @@ import type { MappedNotice } from "@/lib/api-mappers";
 import { noticesApi, API_BASE_URL } from "@/lib/api-client";
 
 export const Route = createFileRoute("/_admin/avisos")({
-  head: () => ({ meta: [{ title: "Avisos de pago — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Avisos de pago — CGSolutions" }] }),
   component: NoticesPage,
 });
 
@@ -68,7 +68,7 @@ function NoticeDocument({ n }: { n: MappedNotice }) {
               </div>
               <div>
                 <p className="text-lg font-semibold tracking-tight">
-                  {company?.companyName || "Bitlogic"}
+                  {company?.companyName || "CGSolutions"}
                 </p>
                 <p className="text-[11px] uppercase tracking-widest text-zinc-500">
                   Diseño web · Hosting
@@ -134,7 +134,7 @@ function NoticeDocument({ n }: { n: MappedNotice }) {
 
       <div className="border-t border-zinc-200 bg-zinc-50 p-6 text-xs text-zinc-500">
         <p>
-          Gracias por confiar en Bitlogic. Para consultas escribinos a{" "}
+          Gracias por confiar en CGSolutions. Para consultas escribinos a{" "}
           <span className="font-medium text-zinc-700">facturacion@bitlogic.dev</span>.
         </p>
         <p className="mt-1">

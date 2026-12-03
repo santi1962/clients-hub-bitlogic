@@ -107,12 +107,7 @@ export function AppSidebar() {
     <Sidebar collapsible="icon">
       <SidebarHeader className="border-b border-sidebar-border">
         <div className="flex items-center gap-2 px-2 py-3">
-          <svg viewBox="0 0 128 128" className="h-9 w-9" xmlns="http://www.w3.org/2000/svg">
-            <g stroke="#2563eb" strokeWidth="16" fill="none" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M 35 20 L 10 64 L 35 108"/>
-              <path d="M 93 20 L 118 64 L 93 108"/>
-            </g>
-          </svg>
+          <img src="/assets/brand/cgs-icon.png" alt="CGSolutions" className="h-9 w-auto" />
           <div className="flex items-center group-data-[collapsible=icon]:hidden">
             <span className="text-lg font-bold tracking-tight">{BRAND.companyName}</span>
           </div>
@@ -166,7 +161,7 @@ export function AppSidebar() {
 
       <SidebarFooter className="border-t border-sidebar-border">
         <div className="px-2 py-2 text-[11px] text-muted-foreground group-data-[collapsible=icon]:hidden">
-          v1.1 · Bitlogic SaaS
+          v1.1 · CGSolutions SaaS
         </div>
       </SidebarFooter>
     </Sidebar>

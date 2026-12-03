@@ -37,7 +37,7 @@ import { cn } from "@/lib/utils";
 import { taskPriorityToDb } from "@/lib/api-mappers";
 
 export const Route = createFileRoute("/_admin/tareas/")({
-  head: () => ({ meta: [{ title: "Tareas — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Tareas — CGSolutions" }] }),
   component: TareasPage,
 });
 

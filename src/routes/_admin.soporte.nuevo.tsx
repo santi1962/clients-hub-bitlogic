@@ -16,7 +16,7 @@ import {
 } from "@/components/ui/select";
 
 export const Route = createFileRoute("/_admin/soporte/nuevo")({
-  head: () => ({ meta: [{ title: "Nuevo Ticket — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Nuevo Ticket — CGSolutions" }] }),
   component: NewTicketPage,
 });
 

@@ -20,7 +20,7 @@ import { formatDate, formatMoney } from "@/lib/format";
 import { useDomain, useRenewDomain, useDeleteDomain, useSendDomainReminder } from "@/lib/queries";
 
 export const Route = createFileRoute("/_admin/dominios/$id")({
-  head: () => ({ meta: [{ title: "Dominio — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Dominio — CGSolutions" }] }),
   component: DominioDetail,
   notFoundComponent: () => <div className="p-8">Dominio no encontrado.</div>,
 });

@@ -16,7 +16,7 @@ import { request, getAccessToken, API_BASE_URL } from "@/lib/api-client";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/_admin/backups")({
-  head: () => ({ meta: [{ title: "Backups — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Backups — CGSolutions" }] }),
   component: BackupsPage,
 });
 

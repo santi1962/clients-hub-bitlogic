@@ -44,7 +44,7 @@ const MONTHS_ES = [
 ];
 
 export const Route = createFileRoute("/_admin/")({
-  head: () => ({ meta: [{ title: "Dashboard — Bitlogic Client Portal" }] }),
+  head: () => ({ meta: [{ title: "Dashboard — CGSolutions Client Portal" }] }),
   component: Dashboard,
 });
 

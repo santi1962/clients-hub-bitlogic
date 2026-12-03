@@ -21,7 +21,7 @@ import { formatMoney, formatDate } from "@/lib/format";
 import { Skeleton } from "@/components/ui/skeleton";
 
 export const Route = createFileRoute("/_admin/bienvenida")({
-  head: () => ({ meta: [{ title: "Bienvenida — Bitlogic Client Portal" }] }),
+  head: () => ({ meta: [{ title: "Bienvenida — CGSolutions Client Portal" }] }),
   component: Welcome,
 });
 
@@ -42,7 +42,7 @@ function Welcome() {
         <CardContent className="flex flex-wrap items-center justify-between gap-4 p-6">
           <div>
             <p className="text-xs uppercase tracking-widest text-primary/80 flex items-center gap-1.5">
-              <Sparkles className="h-3.5 w-3.5" /> Bitlogic Client Portal
+              <Sparkles className="h-3.5 w-3.5" /> CGSolutions Client Portal
             </p>
             <h1 className="mt-1 text-3xl font-semibold tracking-tight">
               {greet}, {user?.name.split(" ")[0]}

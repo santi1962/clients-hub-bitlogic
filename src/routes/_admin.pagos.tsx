@@ -51,7 +51,7 @@ import { methodToDb, paymentStatusToDb, type MappedPayment } from "@/lib/api-map
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/_admin/pagos")({
-  head: () => ({ meta: [{ title: "Pagos — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Pagos — CGSolutions" }] }),
   component: PaymentsPage,
 });
 

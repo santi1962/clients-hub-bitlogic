@@ -62,7 +62,7 @@ function CopyField({ label, value }: { label: string; value: string }) {
 }
 
 export const Route = createFileRoute("/_admin/usuarios")({
-  head: () => ({ meta: [{ title: "Usuarios y permisos — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Usuarios y permisos — CGSolutions" }] }),
   component: () => (
     <PermissionGuard permission="usuarios">
       <UsersPage />

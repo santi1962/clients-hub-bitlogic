@@ -39,12 +39,7 @@ function LoginPage() {
         {/* Brand panel */}
         <div className="hidden flex-col justify-between border-r border-border/60 p-10 lg:flex">
           <div className="flex items-center gap-2">
-            <svg viewBox="0 0 128 128" className="h-10 w-10" xmlns="http://www.w3.org/2000/svg">
-              <g stroke="#2563eb" strokeWidth="16" fill="none" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M 50 20 L 20 64 L 50 108"/>
-                <path d="M 78 20 L 108 64 L 78 108"/>
-              </g>
-            </svg>
+            <img src="/assets/brand/cgs-icon.png" alt="CGSolutions" className="h-10 w-auto" />
             <div className="flex items-center">
               <div className="text-2xl font-bold tracking-tight">{BRAND.companyName}</div>
             </div>
@@ -76,13 +71,8 @@ function LoginPage() {
         <div className="flex items-center justify-center p-6">
           <div className="w-full max-w-sm space-y-6 rounded-2xl border border-border/60 bg-card/40 p-8 text-center shadow-xl backdrop-blur">
             <div className="space-y-1 text-center lg:hidden">
-              <svg viewBox="0 0 128 128" className="mx-auto h-10 w-10" xmlns="http://www.w3.org/2000/svg">
-                <g stroke="#2563eb" strokeWidth="16" fill="none" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M 35 20 L 10 64 L 35 108"/>
-                  <path d="M 93 20 L 118 64 L 93 108"/>
-                </g>
-              </svg>
-              <div className="pt-1 text-sm font-semibold">Bitlogic</div>
+              <img src="/assets/brand/cgs-icon.png" alt="CGSolutions" className="mx-auto h-10 w-auto" />
+              <div className="pt-1 text-sm font-semibold">CGSolutions</div>
             </div>
 
             <div className="flex justify-center text-muted-foreground">

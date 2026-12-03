@@ -13,7 +13,7 @@ import { settingsApi } from "@/lib/api-client";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export const Route = createFileRoute("/_admin/plantillas")({
-  head: () => ({ meta: [{ title: "Plantillas — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Plantillas — CGSolutions" }] }),
   component: TemplatesPage,
 });
 
@@ -30,7 +30,7 @@ const TEMPLATES: Template[] = [
     id: "venc",
     name: "Aviso de vencimiento",
     subject: "Tu servicio {servicio} vence el {fecha}",
-    body: "Hola {cliente},\n\nTe recordamos que el servicio {servicio} vence el {fecha} por un monto de {monto}.\n\nPodés abonar desde tu portal: {link_portal}\n\nSaludos,\nEquipo Bitlogic",
+    body: "Hola {cliente},\n\nTe recordamos que el servicio {servicio} vence el {fecha} por un monto de {monto}.\n\nPodés abonar desde tu portal: {link_portal}\n\nSaludos,\nEquipo CGSolutions",
     tags: ["{cliente}", "{servicio}", "{fecha}", "{monto}", "{link_portal}"],
   },
   {

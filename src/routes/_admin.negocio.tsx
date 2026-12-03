@@ -17,7 +17,7 @@ import {
 import { request, getAccessToken } from "@/lib/api-client";
 
 export const Route = createFileRoute("/_admin/negocio")({
-  head: () => ({ meta: [{ title: "Dashboard Negocio — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Dashboard Negocio — CGSolutions" }] }),
   component: NegocioPage,
 });
 

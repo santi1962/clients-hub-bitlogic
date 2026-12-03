@@ -7,7 +7,7 @@ import { Bell, CheckCheck } from "lucide-react";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/_admin/notificaciones")({
-  head: () => ({ meta: [{ title: "Notificaciones — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Notificaciones — CGSolutions" }] }),
   component: NotificationsPage,
 });
 

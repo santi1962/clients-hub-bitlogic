@@ -7,7 +7,7 @@ import { Label } from "@/components/ui/label";
 import { authApi } from "@/lib/api-client";
 
 export const Route = createFileRoute("/reset-password")({
-  head: () => ({ meta: [{ title: "Restablecer contraseña — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Restablecer contraseña — CGSolutions" }] }),
   validateSearch: (search: Record<string, unknown>) => ({
     token: typeof search.token === "string" ? search.token : "",
   }),
@@ -54,7 +54,7 @@ function ResetPasswordPage() {
             <Zap className="h-5 w-5" />
           </div>
           <div className="leading-tight">
-            <div className="text-sm font-semibold tracking-tight">Bitlogic</div>
+            <div className="text-sm font-semibold tracking-tight">CGSolutions</div>
             <div className="text-[10px] uppercase tracking-widest text-muted-foreground">
               Nueva contraseña
             </div>

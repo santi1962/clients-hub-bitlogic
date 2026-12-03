@@ -28,7 +28,7 @@ import { useTickets } from "@/lib/queries";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/_admin/soporte/")({
-  head: () => ({ meta: [{ title: "Soporte — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Soporte — CGSolutions" }] }),
   component: SoportePage,
 });
 

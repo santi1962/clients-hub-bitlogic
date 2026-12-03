@@ -15,7 +15,7 @@ import { CheckCircle2, Circle, Loader2, AlertCircle } from "lucide-react";
 import { request } from "@/lib/api-client";
 
 export const Route = createFileRoute("/_admin/onboarding")({
-  head: () => ({ meta: [{ title: "Onboarding de Clientes — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Onboarding de Clientes — CGSolutions" }] }),
   component: OnboardingPage,
 });
 

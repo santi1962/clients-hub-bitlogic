@@ -1,5 +1,5 @@
 /**
- * Bitlogic — Workflows operativos (modal wizards).
+ * CGSolutions — Workflows operativos (modal wizards).
  * Cada workflow es un dialog multi-step que llama las APIs existentes.
  */
 import { useState } from "react";

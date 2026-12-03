@@ -23,7 +23,7 @@ import {
 } from "lucide-react";
 
 export const Route = createFileRoute("/_admin/arquitectura")({
-  head: () => ({ meta: [{ title: "Arquitectura Backend — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Arquitectura Backend — CGSolutions" }] }),
   component: ArchitecturePage,
 });
 

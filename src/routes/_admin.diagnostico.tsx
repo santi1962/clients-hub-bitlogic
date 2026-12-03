@@ -6,7 +6,7 @@ import { AlertCircle, CheckCircle2, AlertTriangle, Loader2 } from "lucide-react"
 import { getAccessToken, request } from "@/lib/api-client";
 
 export const Route = createFileRoute("/_admin/diagnostico")({
-  head: () => ({ meta: [{ title: "Diagnóstico — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Diagnóstico — CGSolutions" }] }),
   component: DiagnosticoPage,
 });
 
@@ -134,7 +134,7 @@ function DiagnosticoPage() {
       <div>
         <h1 className="text-3xl font-bold">Diagnóstico del Sistema</h1>
         <p className="text-muted-foreground mt-2">
-          Estado actual de los componentes de Bitlogic Client Hub
+          Estado actual de los componentes de CGSolutions Client Hub
         </p>
       </div>
 

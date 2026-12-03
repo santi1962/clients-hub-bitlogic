@@ -37,7 +37,7 @@ import { formatMoney } from "@/lib/format";
 import { useBillingSummary } from "@/lib/queries";
 
 export const Route = createFileRoute("/_admin/cobranza")({
-  head: () => ({ meta: [{ title: "Cobranza — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Cobranza — CGSolutions" }] }),
   component: CobranzaPage,
 });
 

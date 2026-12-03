@@ -54,7 +54,7 @@ function PortalServicios() {
             <p className="text-xs font-medium uppercase tracking-widest text-accent">
               Hola, {client.name.split(" ")[0]}
             </p>
-            <h1 className="mt-2 text-3xl font-semibold tracking-tight">Tu hosting con Bitlogic</h1>
+            <h1 className="mt-2 text-3xl font-semibold tracking-tight">Tu hosting con CGSolutions</h1>
             <p className="mt-2 text-sm text-muted-foreground">
               Gestioná tus servicios, dominios, pagos y tickets desde un solo lugar.
             </p>

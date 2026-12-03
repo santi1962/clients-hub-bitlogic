@@ -44,7 +44,7 @@ import { formatMoney, formatDate } from "@/lib/format";
 import { useServices, usePlans, useClients, useCreateService, useDeleteService } from "@/lib/queries";
 
 export const Route = createFileRoute("/_admin/servicios/")({
-  head: () => ({ meta: [{ title: "Servicios de hosting — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Servicios de hosting — CGSolutions" }] }),
   component: ServicesPage,
 });
 

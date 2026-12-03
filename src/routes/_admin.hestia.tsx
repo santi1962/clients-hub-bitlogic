@@ -24,7 +24,7 @@ import { toast } from "sonner";
 import { hestiaApi } from "@/lib/api-client";
 
 export const Route = createFileRoute("/_admin/hestia")({
-  head: () => ({ meta: [{ title: "HestiaCP — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "HestiaCP — CGSolutions" }] }),
   component: HestiaPage,
 });
 

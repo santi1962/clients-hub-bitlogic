@@ -22,7 +22,7 @@ import {
 import { ActivityTimeline } from "@/components/activity-timeline";
 
 export const Route = createFileRoute("/_admin/workflows")({
-  head: () => ({ meta: [{ title: "Workflows — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Workflows — CGSolutions" }] }),
   component: WorkflowsPage,
 });
 

@@ -33,7 +33,7 @@ import { io } from "socket.io-client";
 import { SecureAttachment } from "@/components/secure-attachment";
 
 export const Route = createFileRoute("/_admin/soporte/$id")({
-  head: () => ({ meta: [{ title: "Ticket — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Ticket — CGSolutions" }] }),
   component: TicketDetail,
   notFoundComponent: () => <div className="p-8">Ticket no encontrado.</div>,
 });

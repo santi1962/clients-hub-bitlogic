@@ -10,7 +10,7 @@ import { getAccessToken, API_BASE_URL } from "@/lib/api-client";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/_admin/automatizaciones")({
-  head: () => ({ meta: [{ title: "Automatizaciones — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Automatizaciones — CGSolutions" }] }),
   component: AutomatizacionesPage,
 });
 
@@ -64,7 +64,7 @@ function WhatsAppCard() {
   const [status, setStatus] = useState<WhatsAppStatus | null>(null);
   const [busy, setBusy] = useState(false);
   const [testPhone, setTestPhone] = useState("");
-  const [testMessage, setTestMessage] = useState("Hola, este es un mensaje de prueba de Bitlogic.");
+  const [testMessage, setTestMessage] = useState("Hola, este es un mensaje de prueba de CGSolutions.");
 
   async function loadStatus() {
     try {

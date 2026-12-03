@@ -1,6 +1,6 @@
 /**
  * ============================================================
- * Bitlogic — API Client (FRONTEND ↔ BACKEND BRIDGE)
+ * CGSolutions — API Client (FRONTEND ↔ BACKEND BRIDGE)
  * ------------------------------------------------------------
  * Esta capa centraliza TODAS las llamadas al backend.
  *

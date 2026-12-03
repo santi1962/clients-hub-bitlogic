@@ -27,7 +27,7 @@ import { formatDate } from "@/lib/format";
 import { useClients, useCreateClient } from "@/lib/queries";
 
 export const Route = createFileRoute("/_admin/clientes/")({
-  head: () => ({ meta: [{ title: "Clientes — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Clientes — CGSolutions" }] }),
   component: ClientsPage,
 });
 

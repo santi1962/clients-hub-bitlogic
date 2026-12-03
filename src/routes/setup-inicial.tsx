@@ -32,7 +32,7 @@ import { request } from "@/lib/api-client";
 
 export const Route = createFileRoute("/setup-inicial")({
   head: () => ({
-    meta: [{ title: "Setup Inicial — Bitlogic Client Hub" }],
+    meta: [{ title: "Setup Inicial — CGSolutions Client Hub" }],
   }),
   component: SetupInicial,
 });
@@ -61,7 +61,7 @@ function SetupInicial() {
       <div className="mx-auto max-w-6xl px-6 py-12">
         {/* Header */}
         <div className="mb-8 space-y-2">
-          <h1 className="text-3xl font-bold tracking-tight">Setup Inicial — Bitlogic</h1>
+          <h1 className="text-3xl font-bold tracking-tight">Setup Inicial — CGSolutions</h1>
           <p className="text-muted-foreground">
             Configura los datos necesarios antes de poner el sistema en producción.
           </p>

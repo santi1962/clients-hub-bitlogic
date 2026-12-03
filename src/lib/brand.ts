@@ -1,5 +1,5 @@
 /**
- * Bitlogic Branding Constants
+ * CGSolutions Branding Constants
  * ============================================================
  * Centralized branding configuration
  * Used across the application for consistent messaging
@@ -7,29 +7,29 @@
 
 export const BRAND = {
   // === Company & Product ===
-  appName: "Bitlogic Client Hub",
-  companyName: "Bitlogic",
+  appName: "CGSolutions Client Hub",
+  companyName: "CGSolutions",
   slogan: "Gestión integral de hosting y dominios",
 
   // === Contact & Web ===
   supportEmail: "soporte@bitlogic.com.ar",
   supportPhone: "+54 9 11 XXXX-XXXX",
-  website: "https://bitlogic.com.ar",
+  website: "https://cgsolutionsdev.com",
 
   // === URLs ===
   urls: {
     dashboard: "/admin",
     login: "/login",
     portal: "/portal",
-    support: "https://bitlogic.com.ar/soporte",
-    docs: "https://docs.bitlogic.com.ar",
+    support: "https://cgsolutionsdev.com/soporte",
+    docs: "https://docs.cgsolutionsdev.com",
   },
 
   // === Messaging ===
   messages: {
-    welcome: "Bienvenido a Bitlogic Client Hub",
+    welcome: "Bienvenido a CGSolutions Client Hub",
     tagline: "Tu portal para gestionar hosting y dominios",
-    copyright: `© ${new Date().getFullYear()} Bitlogic. Todos los derechos reservados.`,
+    copyright: `© ${new Date().getFullYear()} CGSolutions. Todos los derechos reservados.`,
   },
 
   // === Brand Assets (relative paths) ===

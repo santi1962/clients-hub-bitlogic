@@ -19,7 +19,7 @@ import { formatDate, formatMoney } from "@/lib/format";
 import { paymentStatusFromDb, domainStatusFromDb } from "@/lib/api-mappers";
 
 export const Route = createFileRoute("/_admin/operaciones")({
-  head: () => ({ meta: [{ title: "Centro de Operaciones — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Centro de Operaciones — CGSolutions" }] }),
   component: OperacionesPage,
 });
 

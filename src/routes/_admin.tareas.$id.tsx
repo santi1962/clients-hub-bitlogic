@@ -16,7 +16,7 @@ import { useTask, useUpdateTask, useDeleteTask } from "@/lib/queries";
 import { taskStatusToDb } from "@/lib/api-mappers";
 
 export const Route = createFileRoute("/_admin/tareas/$id")({
-  head: () => ({ meta: [{ title: "Tarea — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Tarea — CGSolutions" }] }),
   component: TaskDetail,
   notFoundComponent: () => <div className="p-8">Tarea no encontrada.</div>,
 });

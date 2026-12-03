@@ -40,7 +40,7 @@ import {
 } from "@/lib/queries";
 
 export const Route = createFileRoute("/_admin/clientes/$id")({
-  head: () => ({ meta: [{ title: "Cliente — Bitlogic" }] }),
+  head: () => ({ meta: [{ title: "Cliente — CGSolutions" }] }),
   component: ClientDetail,
   notFoundComponent: () => <div className="p-8">Cliente no encontrado.</div>,
 });
