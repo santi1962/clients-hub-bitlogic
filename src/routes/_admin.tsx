@@ -1,3 +1,4 @@
+import { CreditoCgs } from "@/components/credito-cgs";
 import { createFileRoute, Link, Outlet, useNavigate } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
@@ -49,8 +50,9 @@ function AdminLayout() {
                     <UserMenu />
                   </div>
                 </header>
-                <main className="flex-1 p-6">
+                <main className="flex-1 p-4 md:p-6">
                   <Outlet />
+                  <CreditoCgs className="mt-8" />
                 </main>
               </div>
             </div>

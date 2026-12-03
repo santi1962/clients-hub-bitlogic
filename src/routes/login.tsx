@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect } from "react";
 import { ArrowRight, Loader2 } from "lucide-react";
 import { BRAND } from "@/lib/brand";
+import { CreditoCgs } from "@/components/credito-cgs";
 
 export const Route = createFileRoute("/login")({
   head: () => ({ meta: [{ title: `Ingresar — ${BRAND.appName}` }] }),
@@ -37,7 +38,7 @@ function LoginPage() {
 
       <div className="relative grid min-h-screen lg:grid-cols-2">
         {/* Brand panel */}
-        <div className="hidden flex-col justify-between border-r border-border/60 p-10 lg:flex">
+        <div className="hidden flex-col justify-between border-r p-10 cgs-panel lg:flex">
           <div className="flex items-center gap-2">
             <img src="/assets/brand/cgs-icon.png" alt="CGSolutions" className="h-10 w-auto" />
             <div className="flex items-center">
@@ -45,7 +46,7 @@ function LoginPage() {
             </div>
           </div>
           <div className="space-y-4">
-            <h1 className="text-3xl font-semibold tracking-tight">
+            <h1 className="cgs-grad-text text-4xl font-semibold leading-tight">
               {BRAND.appName}
             </h1>
             <p className="max-w-md text-sm text-muted-foreground">
@@ -69,7 +70,7 @@ function LoginPage() {
 
         {/* Redirect */}
         <div className="flex items-center justify-center p-6">
-          <div className="w-full max-w-sm space-y-6 rounded-2xl border border-border/60 bg-card/40 p-8 text-center shadow-xl backdrop-blur">
+          <div className="w-full max-w-sm space-y-6 cgs-card rounded-2xl border bg-card p-8 text-center">
             <div className="space-y-1 text-center lg:hidden">
               <img src="/assets/brand/cgs-icon.png" alt="CGSolutions" className="mx-auto h-10 w-auto" />
               <div className="pt-1 text-sm font-semibold">CGSolutions</div>
@@ -99,6 +100,7 @@ function LoginPage() {
                 Acceder al portal del cliente
               </Link>
             </div>
+            <CreditoCgs className="border-t pt-4" />
           </div>
         </div>
       </div>

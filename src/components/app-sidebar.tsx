@@ -104,7 +104,7 @@ export function AppSidebar() {
   };
 
   return (
-    <Sidebar collapsible="icon">
+    <Sidebar collapsible="icon" variant="floating">
       <SidebarHeader className="border-b border-sidebar-border">
         <div className="flex items-center gap-2 px-2 py-3">
           <img src="/assets/brand/cgs-icon.png" alt="CGSolutions" className="h-9 w-auto" />

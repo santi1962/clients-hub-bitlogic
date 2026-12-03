@@ -13,10 +13,11 @@
 //                                 del SSO de staff en /login.
 // ============================================================
 
+import { CreditoCgs } from "@/components/credito-cgs";
 import { createFileRoute, Link, Outlet, useNavigate, useRouterState } from "@tanstack/react-router";
 import { useEffect, useState, type ReactNode } from "react";
 import {
-  Zap,
+ 
   ArrowLeft,
   LayoutDashboard,
   Globe,
@@ -120,9 +121,7 @@ function PortalContent({ user }: { user: AuthUser }) {
       <header className="border-b border-border/60 bg-card/40 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-primary-foreground shadow-[0_0_18px_-2px_var(--color-primary)]">
-              <Zap className="h-5 w-5" />
-            </div>
+            <img src="/assets/brand/cgs-icon.png" alt="CGSolutions" className="h-9 w-auto" />
             <div>
               <p className="text-sm font-semibold tracking-tight">CGSolutions</p>
               <p className="text-[11px] uppercase tracking-widest text-muted-foreground">
@@ -222,13 +221,13 @@ function PortalLoginForm() {
       </div>
 
       <div className="relative grid min-h-screen lg:grid-cols-2">
-        <div className="hidden flex-col justify-between border-r border-border/60 p-10 lg:flex">
+        <div className="hidden flex-col justify-between border-r p-10 cgs-panel lg:flex">
           <div className="flex items-center gap-2">
             <img src="/assets/brand/cgs-icon.png" alt="CGSolutions" className="h-10 w-auto" />
             <div className="text-2xl font-bold tracking-tight">{BRAND.companyName}</div>
           </div>
           <div className="space-y-4">
-            <h1 className="text-3xl font-semibold tracking-tight">Portal del cliente</h1>
+            <h1 className="cgs-grad-text text-4xl font-semibold leading-tight">Portal del cliente</h1>
             <p className="max-w-md text-sm text-muted-foreground">{BRAND.slogan}</p>
           </div>
           <div className="text-[11px] text-muted-foreground">
@@ -239,7 +238,7 @@ function PortalLoginForm() {
         <div className="flex items-center justify-center p-6">
           <form
             onSubmit={submit}
-            className="w-full max-w-sm space-y-6 rounded-2xl border border-border/60 bg-card/40 p-8 shadow-xl backdrop-blur"
+            className="w-full max-w-sm space-y-6 cgs-card rounded-2xl border bg-card p-8"
           >
             <div className="space-y-1 text-center lg:hidden">
               <img src="/assets/brand/cgs-icon.png" alt="CGSolutions" className="mx-auto h-10 w-auto" />
@@ -322,6 +321,7 @@ function PortalLoginForm() {
                 </Link>
               </div>
             </div>
+            <CreditoCgs className="border-t pt-4" />
           </form>
         </div>
       </div>

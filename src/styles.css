@@ -1,10 +1,13 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@import "@fontsource-variable/geist";
+@import "./cgs-theme.css";
 
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  --font-sans: var(--font-sans);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -51,47 +54,11 @@
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
-/* Bitlogic dark theme — fondo oscuro, azul eléctrico, blanco, gris, celeste */
-:root {
-  --radius: 0.625rem;
-  --background: oklch(0.17 0.03 260);
-  --foreground: oklch(0.98 0.005 240);
-  --card: oklch(0.22 0.035 260);
-  --card-foreground: oklch(0.98 0.005 240);
-  --popover: oklch(0.22 0.035 260);
-  --popover-foreground: oklch(0.98 0.005 240);
-  --primary: oklch(0.62 0.22 255);            /* azul eléctrico */
-  --primary-foreground: oklch(0.99 0.005 240);
-  --secondary: oklch(0.28 0.04 260);
-  --secondary-foreground: oklch(0.98 0.005 240);
-  --muted: oklch(0.26 0.035 260);
-  --muted-foreground: oklch(0.72 0.02 250);
-  --accent: oklch(0.78 0.12 230);              /* celeste */
-  --accent-foreground: oklch(0.17 0.03 260);
-  --destructive: oklch(0.62 0.22 25);
-  --destructive-foreground: oklch(0.99 0.005 240);
-  --success: oklch(0.7 0.16 155);
-  --success-foreground: oklch(0.15 0.03 160);
-  --warning: oklch(0.78 0.16 75);
-  --warning-foreground: oklch(0.2 0.04 70);
-  --info: oklch(0.78 0.12 230);
-  --info-foreground: oklch(0.17 0.03 260);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 12%);
-  --ring: oklch(0.62 0.22 255);
-  --chart-1: oklch(0.62 0.22 255);
-  --chart-2: oklch(0.78 0.12 230);
-  --chart-3: oklch(0.7 0.16 155);
-  --chart-4: oklch(0.78 0.16 75);
-  --chart-5: oklch(0.62 0.22 25);
-  --sidebar: oklch(0.14 0.03 260);
-  --sidebar-foreground: oklch(0.95 0.005 240);
-  --sidebar-primary: oklch(0.62 0.22 255);
-  --sidebar-primary-foreground: oklch(0.99 0.005 240);
-  --sidebar-accent: oklch(0.22 0.035 260);
-  --sidebar-accent-foreground: oklch(0.98 0.005 240);
-  --sidebar-border: oklch(1 0 0 / 8%);
-  --sidebar-ring: oklch(0.62 0.22 255);
+/* Colores y tipografía: ver cgs-theme.css (compartido con Bitiando).
+   En el hub `accent` se usa como color de texto, por eso es claro. */
+:root:root {
+  --accent: #a5b4fc;
+  --accent-foreground: #0a0a12;
 }
 
 @layer base {
