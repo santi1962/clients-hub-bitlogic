@@ -12,7 +12,7 @@ export const BRAND = {
   slogan: "Gestión integral de hosting y dominios",
 
   // === Contact & Web ===
-  supportEmail: "soporte@bitlogic.com.ar",
+  supportEmail: "hello@cgsolutionsdev.com",
   supportPhone: "+54 9 11 XXXX-XXXX",
   website: "https://cgsolutionsdev.com",
 

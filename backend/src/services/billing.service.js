@@ -722,7 +722,7 @@ export async function generateNoticePdf(noticeId) {
     const status = statusMeta[notice.status] ?? { label: notice.status, fg: "#374151", bg: "#f3f4f6" };
 
     // ── Header: logo + título/número/estado ─────────────────────
-    const companyName = company?.companyName || "BITLOGIC";
+    const companyName = company?.companyName || "CGSOLUTIONS";
     if (logo) {
       const h = 34;
       const w = (logo.width / logo.height) * h;
@@ -813,7 +813,7 @@ export async function generateNoticePdf(noticeId) {
       MARGIN, footerY + 8, { align: "center", width: CONTENT_W },
     );
     doc.fontSize(8).fillColor("#9ca3af").text(
-      "Este es un comprobante electrónico generado por Bitlogic.",
+      "Este es un comprobante electrónico generado por CGSolutions.",
       MARGIN, footerY + 20, { align: "center", width: CONTENT_W },
     );
 

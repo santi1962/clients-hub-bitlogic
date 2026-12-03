@@ -135,7 +135,7 @@ function NoticeDocument({ n }: { n: MappedNotice }) {
       <div className="border-t border-zinc-200 bg-zinc-50 p-6 text-xs text-zinc-500">
         <p>
           Gracias por confiar en CGSolutions. Para consultas escribinos a{" "}
-          <span className="font-medium text-zinc-700">facturacion@bitlogic.dev</span>.
+          <span className="font-medium text-zinc-700">hello@cgsolutionsdev.com</span>.
         </p>
         <p className="mt-1">
           Este aviso vence el {formatLongDate(n.dueAt)}. Pasada esa fecha el servicio puede ser

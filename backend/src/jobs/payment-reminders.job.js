@@ -118,7 +118,7 @@ export async function paymentRemindersDaily() {
             reminderType === "reminder_due_today" ? "vence hoy" : `vence en ${daysUntilDue} días`;
           sendWhatsAppMessage(
             notice.contact_phone,
-            `Hola ${notice.company}, te recordamos que tu aviso de pago ${notice.notice_number} por $${notice.amount} ${label} (${notice.due_date.toISOString?.().slice(0, 10) ?? notice.due_date}). Gracias por confiar en Bitlogic.`,
+            `Hola ${notice.company}, te recordamos que tu aviso de pago ${notice.notice_number} por $${notice.amount} ${label} (${notice.due_date.toISOString?.().slice(0, 10) ?? notice.due_date}). Gracias por confiar en CGSolutions.`,
           ).catch(() => {});
         }
 

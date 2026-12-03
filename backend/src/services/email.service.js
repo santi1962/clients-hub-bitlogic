@@ -33,23 +33,23 @@ function getTransporter() {
 const DEFAULT_TEMPLATES = {
   venc: {
     subject: "Tu servicio {servicio} vence el {fecha}",
-    body: "Hola {cliente},\n\nTe recordamos que el servicio {servicio} vence el {fecha} por un monto de {monto}.\n\nPodés abonar desde tu portal: {link_portal}\n\nSaludos,\nEquipo Bitlogic",
+    body: "Hola {cliente},\n\nTe recordamos que el servicio {servicio} vence el {fecha} por un monto de {monto}.\n\nPodés abonar desde tu portal: {link_portal}\n\nSaludos,\nEquipo CGSolutions",
   },
   pago_ok: {
     subject: "Recibimos tu pago — {monto}",
-    body: "Hola {cliente},\n\nConfirmamos la recepción de tu pago por {monto} correspondiente a {servicio}.\n\n¡Gracias por confiar en nosotros!\n\nBitlogic",
+    body: "Hola {cliente},\n\nConfirmamos la recepción de tu pago por {monto} correspondiente a {servicio}.\n\n¡Gracias por confiar en nosotros!\n\nCGSolutions",
   },
   suspendido: {
     subject: "Suspensión del servicio {servicio}",
-    body: "Hola {cliente},\n\nPor falta de pago hemos suspendido temporalmente el servicio {servicio}. Para reactivarlo, regularizá el aviso vencido desde el portal.\n\nBitlogic",
+    body: "Hola {cliente},\n\nPor falta de pago hemos suspendido temporalmente el servicio {servicio}. Para reactivarlo, regularizá el aviso vencido desde el portal.\n\nCGSolutions",
   },
   reactivado: {
     subject: "Servicio {servicio} reactivado",
-    body: "Hola {cliente},\n\nTu servicio {servicio} fue reactivado. Disculpá las molestias.\n\nBitlogic",
+    body: "Hola {cliente},\n\nTu servicio {servicio} fue reactivado. Disculpá las molestias.\n\nCGSolutions",
   },
   dominio: {
     subject: "Tu dominio {dominio} vence pronto",
-    body: "Hola {cliente},\n\nEl dominio {dominio} vence el {fecha}. Te recomendamos renovarlo con anticipación para evitar la pérdida.\n\nBitlogic",
+    body: "Hola {cliente},\n\nEl dominio {dominio} vence el {fecha}. Te recomendamos renovarlo con anticipación para evitar la pérdida.\n\nCGSolutions",
   },
 };
 
@@ -194,7 +194,7 @@ export const emailService = {
       await logEmail({
         type: "payment_notice",
         recipient: "unknown",
-        subject: `Aviso de pago - Bitlogic`,
+        subject: `Aviso de pago - CGSolutions`,
         status: "failed",
         errorMessage: err.message,
         noticeId,
@@ -240,7 +240,7 @@ export const emailService = {
         <blockquote style="border-left: 4px solid #ccc; padding-left: 10px;">
           ${message.message}
         </blockquote>
-        <p>Ingresá a tu portal para ver el detalle: <a href="https://portal.bitlogic.com.ar/tickets/${ticketId}">Ver ticket</a></p>
+        <p>Ingresá a tu portal para ver el detalle: <a href="https://hub.cgsolutionsdev.com/tickets/${ticketId}">Ver ticket</a></p>
       `;
 
       const { success, messageId: providerId } = await this.sendEmail({
@@ -507,14 +507,14 @@ export const emailService = {
    */
   async sendPortalInviteEmail({ to, name, password }) {
     const portalUrl = `${config.frontendUrl}/portal`;
-    const subject = "Acceso a tu portal de cliente — Bitlogic";
+    const subject = "Acceso a tu portal de cliente — CGSolutions";
     const html = `
       <h2>Hola ${name},</h2>
       <p>Ya podés ingresar a tu portal de cliente para ver tus servicios, dominios y facturación.</p>
       <p><strong>Link de acceso:</strong> <a href="${portalUrl}">${portalUrl}</a></p>
       <p><strong>Email:</strong> ${to}<br><strong>Contraseña:</strong> ${password}</p>
       <p>Vas a poder cambiar la contraseña desde el portal una vez que ingreses.</p>
-      <p>Saludos,<br>Equipo Bitlogic</p>
+      <p>Saludos,<br>Equipo CGSolutions</p>
     `;
 
     try {
@@ -550,10 +550,10 @@ export const emailService = {
    * Send test email (for admin testing)
    */
   async testEmail(to) {
-    const subject = "Email de prueba - Bitlogic";
+    const subject = "Email de prueba - CGSolutions";
     const html = `
       <h2>¡Hola!</h2>
-      <p>Este es un email de prueba de Bitlogic.</p>
+      <p>Este es un email de prueba de CGSolutions.</p>
       <p>Si recibes esto, la configuración SMTP funciona correctamente.</p>
       <p><strong>Enviado a las:</strong> ${new Date().toISOString()}</p>
     `;

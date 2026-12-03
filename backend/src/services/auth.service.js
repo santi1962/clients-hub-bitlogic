@@ -98,7 +98,7 @@ export async function ssoLogin(email) {
   const user = await findActiveUserByEmail(email);
 
   if (!user) {
-    const err = new Error("Tu cuenta no tiene acceso al panel de Bitlogic Hub");
+    const err = new Error("Tu cuenta no tiene acceso al panel de CGSolutions Hub");
     err.status = 403;
     throw err;
   }

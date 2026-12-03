@@ -104,7 +104,7 @@ router.post("/checkout/:noticeId", authRequired, checkoutLimiter, async (req, re
         },
         auto_return: "approved",
         notification_url: `${config.backendPublicUrl ?? config.frontendUrl}/api/webhooks/mercadopago`,
-        statement_descriptor: "BITLOGIC",
+        statement_descriptor: "CGSOLUTIONS",
       },
     });
 

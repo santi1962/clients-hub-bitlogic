@@ -12,7 +12,7 @@ router.post("/test", authRequired, requireAdmin, async (req, res) => {
       error: { message: "Telegram no está configurado (falta TELEGRAM_BOT_TOKEN o TELEGRAM_CHAT_ID en .env)" },
     });
   }
-  await sendTelegramMessage("✅ Prueba de notificaciones de Bitlogic Client Hub. Si ves esto, Telegram está bien configurado.");
+  await sendTelegramMessage("✅ Prueba de notificaciones de CGSolutions Client Hub. Si ves esto, Telegram está bien configurado.");
   res.json({ ok: true });
 });
 

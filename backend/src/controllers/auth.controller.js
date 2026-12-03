@@ -18,7 +18,7 @@ function refreshCookieOpts(expires) {
 /**
  * SSO con Bitiando: el staff no tiene login propio en el hub, se loguea una
  * sola vez en Bitiando y esa sesión (cookie `bitiando_session`, compartida
- * entre subdominios de *.bitlogic.com.ar) alcanza para entrar acá también.
+ * entre subdominios de *.cgsolutionsdev.com) alcanza para entrar acá también.
  *
  * No confiamos en un JWT compartido: le preguntamos directamente a Bitiando
  * "¿quién es este cookie?" vía su propio /api/auth/me, y recién con esa
@@ -150,13 +150,13 @@ export async function forgotPassword(req, res, next) {
       const resetUrl = `${config.frontendUrl ?? "http://localhost:5173"}/reset-password?token=${result.rawToken}`;
       emailService.sendEmail({
         to: email,
-        subject: "Recuperar contraseña — Bitlogic",
+        subject: "Recuperar contraseña — CGSolutions",
         html: `
           <p>Hola,</p>
           <p>Recibimos una solicitud para restablecer tu contraseña.</p>
           <p><a href="${resetUrl}" style="background:#6366f1;color:#fff;padding:10px 20px;border-radius:6px;text-decoration:none;display:inline-block">Restablecer contraseña</a></p>
           <p>El enlace expira en 15 minutos. Si no solicitaste esto, ignorá este email.</p>
-          <p>Bitlogic</p>
+          <p>CGSolutions</p>
         `,
       }).catch((err) => console.error("[forgot-password] email error:", err.message));
     }
