@@ -39,7 +39,7 @@ async function start() {
   httpServer.headersTimeout = 66_000;
 
   httpServer.listen(config.port, () => {
-    log.info("Bitlogic Backend iniciado", {
+    log.info("CGSolutions Backend iniciado", {
       port: config.port,
       environment: config.nodeEnv,
       corsOrigin: config.cors.origin,

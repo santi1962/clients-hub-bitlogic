@@ -194,12 +194,12 @@ function EmailLogsPage() {
                         </TableCell>
                         <TableCell>
                           {log.status === "sent" ? (
-                            <Badge variant="outline" className="bg-green-50">
+                            <Badge variant="outline" className="bg-green-500/10">
                               <CheckCircle2 className="h-3 w-3 mr-1" />
                               Enviado
                             </Badge>
                           ) : log.status === "failed" ? (
-                            <Badge variant="destructive" className="bg-red-50">
+                            <Badge variant="destructive" className="bg-red-500/10">
                               <AlertCircle className="h-3 w-3 mr-1" />
                               Fallido
                             </Badge>

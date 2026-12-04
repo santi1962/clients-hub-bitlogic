@@ -111,7 +111,7 @@ export async function getBillingSettings(req, res) {
     invoicePrefix: "AV-2026-",
     nextInvoiceNumber: 148,
     invoiceLegalText: "Este aviso no constituye factura. La factura electrónica será emitida una vez acreditado el pago.",
-    bankData: "Banco Galicia\nCBU: 0070123456789012345678\nAlias: BITLOGIC.HOSTING\nTitular: Bitlogic S.R.L.",
+    bankData: "",
   });
 }
 

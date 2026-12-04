@@ -102,7 +102,7 @@ export function SetupCompany() {
       <CardContent className="space-y-6">
         <div className="flex items-start gap-3 rounded-lg bg-blue-500/10 p-3">
           <Info className="mt-0.5 h-4 w-4 shrink-0 text-blue-600" />
-          <p className="text-sm text-blue-700">
+          <p className="text-sm text-blue-300">
             Los datos aquí guardados se mostrarán en todos los reportes y documentos. Usa información REAL de tu empresa.
           </p>
         </div>
@@ -182,14 +182,14 @@ export function SetupCompany() {
         </div>
 
         {error && (
-          <div className="flex items-center gap-2 rounded-lg border border-red-500/30 bg-red-500/10 p-3 text-sm text-red-700">
+          <div className="flex items-center gap-2 rounded-lg border border-red-500/30 bg-red-500/10 p-3 text-sm text-red-300">
             <AlertCircle className="h-4 w-4 shrink-0" />
             {error}
           </div>
         )}
 
         {success && (
-          <div className="flex items-center gap-2 rounded-lg border border-green-500/30 bg-green-500/10 p-3 text-sm text-green-700">
+          <div className="flex items-center gap-2 rounded-lg border border-green-500/30 bg-green-500/10 p-3 text-sm text-green-300">
             <CheckCircle className="h-4 w-4 shrink-0" />
             Configuración guardada correctamente
           </div>

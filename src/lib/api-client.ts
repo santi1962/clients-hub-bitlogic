@@ -153,7 +153,7 @@ export const authApi = {
   /**
    * POST /api/auth/sso → { accessToken, user } + sets refresh cookie httpOnly.
    * SSO con Bitiando: no manda credenciales, el backend reenvía la cookie
-   * `bitiando_session` (compartida entre subdominios *.bitlogic.com.ar) al
+   * `bitiando_session` (compartida entre subdominios *.cgsolutionsdev.com) al
    * /api/auth/me de Bitiando. Falla con 401 si no hay sesión de Bitiando.
    */
   async sso(): Promise<AuthSession> {

@@ -97,7 +97,7 @@ export function SetupReadiness({ readiness: initialReadiness }: ReadinessProps) 
           {readiness.ready ? (
             <>
               <CheckCircle className="mx-auto h-12 w-12 text-green-600" />
-              <h3 className="mt-4 text-lg font-bold text-green-700">
+              <h3 className="mt-4 text-lg font-bold text-green-300">
                 ✅ Sistema listo para producción
               </h3>
               <p className="mt-2 text-sm text-green-600">
@@ -107,10 +107,10 @@ export function SetupReadiness({ readiness: initialReadiness }: ReadinessProps) 
           ) : (
             <>
               <AlertCircle className="mx-auto h-12 w-12 text-amber-600" />
-              <h3 className="mt-4 text-lg font-bold text-amber-700">
+              <h3 className="mt-4 text-lg font-bold text-amber-300">
                 Progreso: {percentage}% ({readiness.completed}/{readiness.total})
               </h3>
-              <div className="mt-3 h-2 w-full rounded-full bg-amber-200">
+              <div className="mt-3 h-2 w-full rounded-full bg-amber-500/25">
                 <div
                   className="h-full rounded-full bg-amber-600 transition-all"
                   style={{ width: `${percentage}%` }}

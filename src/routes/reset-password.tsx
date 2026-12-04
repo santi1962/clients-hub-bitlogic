@@ -1,6 +1,6 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useState } from "react";
-import { Zap, Lock, ArrowLeft, CheckCircle2, Loader2, AlertCircle } from "lucide-react";
+import { Lock, ArrowLeft, CheckCircle2, Loader2, AlertCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -42,17 +42,15 @@ function ResetPasswordPage() {
   };
 
   return (
-    <div className="relative flex min-h-screen items-center justify-center bg-background p-6 text-foreground">
+    <div className="relative flex min-h-screen items-center justify-center overflow-hidden bg-background p-6 text-foreground">
       <div className="pointer-events-none absolute inset-0 opacity-50">
         <div className="absolute -left-24 top-20 h-72 w-72 rounded-full bg-primary/15 blur-3xl" />
         <div className="absolute -right-24 bottom-0 h-72 w-72 rounded-full bg-accent/10 blur-3xl" />
       </div>
 
-      <div className="relative w-full max-w-sm space-y-6 rounded-2xl border border-border/60 bg-card/40 p-8 shadow-xl backdrop-blur">
+      <div className="relative w-full max-w-sm space-y-6 cgs-card rounded-2xl border bg-card p-8">
         <div className="flex items-center gap-2">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary text-primary-foreground">
-            <Zap className="h-5 w-5" />
-          </div>
+          <img src="/assets/brand/cgs-icon.png" alt="CGSolutions" className="h-9 w-auto" />
           <div className="leading-tight">
             <div className="text-sm font-semibold tracking-tight">CGSolutions</div>
             <div className="text-[10px] uppercase tracking-widest text-muted-foreground">

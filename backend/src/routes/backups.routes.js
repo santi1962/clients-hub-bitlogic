@@ -28,7 +28,7 @@ const router = Router();
 async function runMysqlDump(dbUrl, filePath) {
   const parsed = new URL(dbUrl);
   const dbName = parsed.pathname.replace(/^\//, "");
-  const tmpIniPath = path.join(os.tmpdir(), `bitlogic-backup-${randomUUID()}.cnf`);
+  const tmpIniPath = path.join(os.tmpdir(), `cgs-backup-${randomUUID()}.cnf`);
   const iniContent =
     `[client]\n` +
     `user=${decodeURIComponent(parsed.username || "root")}\n` +

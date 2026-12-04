@@ -72,8 +72,8 @@ function SetupInicial() {
           <div
             className={`mb-6 flex items-start gap-3 rounded-lg border px-4 py-4 ${
               readiness.ready
-                ? "border-green-500/30 bg-green-500/10 text-green-700"
-                : "border-amber-500/30 bg-amber-500/10 text-amber-700"
+                ? "border-green-500/30 bg-green-500/10 text-green-300"
+                : "border-amber-500/30 bg-amber-500/10 text-amber-300"
             }`}
           >
             {readiness.ready ? (

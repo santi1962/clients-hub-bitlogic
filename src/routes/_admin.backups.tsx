@@ -114,12 +114,12 @@ function BackupsPage() {
       </div>
 
       {/* Info Card */}
-      <Card className="border-blue-200 bg-blue-50">
+      <Card className="border-blue-500/30 bg-blue-500/10">
         <CardContent className="pt-6 flex items-start gap-3">
           <Info className="h-5 w-5 mt-0.5 text-blue-600 flex-shrink-0" />
           <div>
-            <p className="font-medium text-blue-900">Estrategia de Backups actual</p>
-            <p className="text-sm text-blue-700 mt-1">
+            <p className="font-medium text-blue-300">Estrategia de Backups actual</p>
+            <p className="text-sm text-blue-300 mt-1">
               • Manual: Backup de base de datos bajo demanda con el botón "Crear Backup Ahora"
               <br />• Ubicación: disco local del servidor (carpeta <code>backups/</code>), sin cifrado ni retención automática
               <br />• Recomendado: descargar y guardar cada backup en un lugar externo — ver sección "En desarrollo" más abajo para lo que falta (S3, programación automática, retención)
@@ -253,7 +253,7 @@ function BackupsPage() {
       </div>
 
       {/* Plan de Mejora */}
-      <Card className="border-amber-200 bg-amber-50">
+      <Card className="border-amber-500/30 bg-amber-500/10">
         <CardHeader>
           <CardTitle className="flex items-center gap-2 text-base">
             <AlertCircle className="h-4 w-4 text-amber-600" />

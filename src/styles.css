@@ -70,3 +70,10 @@
     color: var(--color-foreground);
   }
 }
+
+/* Las columnas de una grilla no se ensanchan por una tabla ancha: la tabla se desplaza adentro. */
+@layer base {
+  main .grid > * {
+    min-width: 0;
+  }
+}

@@ -144,10 +144,10 @@ function WhatsAppCard() {
     connected: "Conectado",
   };
   const stateColor: Record<string, string> = {
-    disconnected: "bg-gray-100 text-gray-700",
-    connecting: "bg-amber-100 text-amber-700",
-    qr_pending: "bg-amber-100 text-amber-700",
-    connected: "bg-emerald-100 text-emerald-700",
+    disconnected: "bg-muted text-foreground",
+    connecting: "bg-amber-500/15 text-amber-300",
+    qr_pending: "bg-amber-500/15 text-amber-300",
+    connected: "bg-emerald-500/15 text-emerald-300",
   };
 
   return (
@@ -531,12 +531,12 @@ function AutomatizacionesPage() {
                       className={
                         setting.enabled
                           ? "bg-green-600 text-white"
-                          : "bg-gray-200 text-gray-700"
+                          : "bg-secondary text-foreground"
                       }
                     >
                       {setting.enabled ? "Activado" : "Desactivado"}
                     </Badge>
-                    <Badge variant="outline" className="border-blue-200 bg-blue-50 text-blue-700">
+                    <Badge variant="outline" className="border-blue-500/30 bg-blue-500/10 text-blue-300">
                       <Mail className="h-3 w-3 mr-1" /> Solo email
                     </Badge>
                   </div>
@@ -544,9 +544,9 @@ function AutomatizacionesPage() {
                     Última actualización:{" "}
                     {new Date(setting.updated_at).toLocaleString("es-AR")}
                   </div>
-                  <div className="flex items-start gap-2 bg-amber-50 border border-amber-200 rounded px-3 py-2 text-xs">
+                  <div className="flex items-start gap-2 bg-amber-500/10 border border-amber-500/30 rounded px-3 py-2 text-xs">
                     <AlertCircle className="h-3 w-3 mt-0.5 text-amber-600 flex-shrink-0" />
-                    <div className="text-amber-800">
+                    <div className="text-amber-300">
                       <strong>Seguro:</strong> Solo envía emails, nunca suspende servicios ni
                       modifica estados
                     </div>
@@ -576,7 +576,7 @@ function AutomatizacionesPage() {
             <CardContent className="space-y-3">
               <div className="space-y-2">
                 {adminEmails.map((email) => (
-                  <div key={email} className="flex items-center justify-between bg-gray-50 p-2 rounded">
+                  <div key={email} className="flex items-center justify-between bg-muted p-2 rounded">
                     <span className="text-sm">{email}</span>
                     <Button
                       size="sm"
@@ -617,7 +617,7 @@ function AutomatizacionesPage() {
             <CardContent className="space-y-3">
               <div className="space-y-2">
                 {financeEmails.map((email) => (
-                  <div key={email} className="flex items-center justify-between bg-gray-50 p-2 rounded">
+                  <div key={email} className="flex items-center justify-between bg-muted p-2 rounded">
                     <span className="text-sm">{email}</span>
                     <Button
                       size="sm"
@@ -703,7 +703,7 @@ function AutomatizacionesPage() {
 
         <div className="overflow-x-auto">
           <table className="w-full text-sm">
-            <thead className="border-b bg-gray-50">
+            <thead className="border-b bg-muted">
               <tr>
                 <th className="text-left py-3 px-4 font-medium">Job</th>
                 <th className="text-left py-3 px-4 font-medium">Estado</th>
@@ -714,7 +714,7 @@ function AutomatizacionesPage() {
             </thead>
             <tbody>
               {logs.map((log) => (
-                <tr key={log.id} className="border-b hover:bg-gray-50">
+                <tr key={log.id} className="border-b hover:bg-muted">
                   <td className="py-3 px-4 font-mono text-xs">
                     {log.job_name.replace("_", " ")}
                   </td>
@@ -808,7 +808,7 @@ function AutomatizacionesPage() {
                     <CardTitle className="text-base">{labels[key]}</CardTitle>
                     <p className="text-sm text-muted-foreground mt-1">{setting.description}</p>
                   </div>
-                  <Badge variant="outline" className="bg-gray-100">
+                  <Badge variant="outline" className="bg-muted">
                     Próximamente
                   </Badge>
                 </CardHeader>

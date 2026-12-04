@@ -88,7 +88,7 @@ async function getReadiness() {
     healthy,
     body: {
       status: healthy ? "ok" : "degraded",
-      service: "bitlogic-backend",
+      service: "cgsolutions-backend",
       version: pkgVersion,
       environment: config.nodeEnv,
       uptime: Math.floor(process.uptime()),

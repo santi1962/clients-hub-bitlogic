@@ -82,10 +82,10 @@ function OnboardingPage() {
     return (
       <div className="space-y-4">
         <h1 className="text-3xl font-bold">Onboarding de Clientes</h1>
-        <Card className="border-red-200 bg-red-50">
+        <Card className="border-red-500/30 bg-red-500/10">
           <CardContent className="pt-6 flex items-center gap-3">
             <AlertCircle className="h-5 w-5 text-red-600" />
-            <p className="text-red-700">{error}</p>
+            <p className="text-red-300">{error}</p>
           </CardContent>
         </Card>
       </div>
@@ -194,7 +194,7 @@ function OnboardingPage() {
                       ))}
                       <TableCell className="text-right">
                         <div className="flex items-center gap-2 justify-end">
-                          <div className="w-16 bg-gray-200 rounded-full h-2">
+                          <div className="hidden w-10 rounded-full bg-secondary h-2 2xl:block">
                             <div
                               className="bg-green-600 h-2 rounded-full transition-all"
                               style={{ width: `${progress}%` }}
@@ -213,7 +213,7 @@ function OnboardingPage() {
       </Card>
 
       {/* Step Description */}
-      <Card className="border-blue-200 bg-blue-50">
+      <Card className="border-blue-500/30 bg-blue-500/10">
         <CardHeader>
           <CardTitle className="text-base">Pasos del Onboarding</CardTitle>
         </CardHeader>
@@ -221,41 +221,41 @@ function OnboardingPage() {
           <div className="space-y-2 text-sm">
             {steps.map((step, idx) => (
               <div key={step.key} className="flex items-start gap-3">
-                <span className="font-bold text-blue-700 w-6">{step.order}</span>
+                <span className="font-bold text-blue-300 w-6">{step.order}</span>
                 <div>
-                  <span className="font-medium text-blue-900">{step.label}</span>
+                  <span className="font-medium text-blue-300">{step.label}</span>
                   {idx === 0 && (
-                    <p className="text-xs text-blue-700">
+                    <p className="text-xs text-blue-300">
                       Registro del cliente en el sistema
                     </p>
                   )}
                   {idx === 1 && (
-                    <p className="text-xs text-blue-700">
+                    <p className="text-xs text-blue-300">
                       Creación del plan de hosting para el cliente
                     </p>
                   )}
                   {idx === 2 && (
-                    <p className="text-xs text-blue-700">
+                    <p className="text-xs text-blue-300">
                       Registro del dominio asignado al cliente
                     </p>
                   )}
                   {idx === 3 && (
-                    <p className="text-xs text-blue-700">
+                    <p className="text-xs text-blue-300">
                       Creación de usuario y contraseña para portal
                     </p>
                   )}
                   {idx === 4 && (
-                    <p className="text-xs text-blue-700">
+                    <p className="text-xs text-blue-300">
                       Sincronización de datos con HestiaCP
                     </p>
                   )}
                   {idx === 5 && (
-                    <p className="text-xs text-blue-700">
+                    <p className="text-xs text-blue-300">
                       Generación automática de primer aviso de pago
                     </p>
                   )}
                   {idx === 6 && (
-                    <p className="text-xs text-blue-700">
+                    <p className="text-xs text-blue-300">
                       Registro del primer pago en el sistema
                     </p>
                   )}

@@ -118,12 +118,12 @@ function HestiaPage() {
           ) : connected ? (
             <div className="flex items-center gap-2">
               <CheckCircle2 className="h-5 w-5 text-green-600" />
-              <p className="text-sm text-green-700">Conectado a HestiaCP</p>
+              <p className="text-sm text-green-300">Conectado a HestiaCP</p>
             </div>
           ) : (
             <div className="flex items-center gap-2">
               <AlertCircle className="h-5 w-5 text-red-600" />
-              <p className="text-sm text-red-700">No conectado a HestiaCP</p>
+              <p className="text-sm text-red-300">No conectado a HestiaCP</p>
             </div>
           )}
         </CardContent>

@@ -34,7 +34,7 @@ function AdminLayout() {
           <SidebarProvider>
             <div className="flex min-h-screen w-full bg-background text-foreground">
               <AppSidebar />
-              <div className="flex flex-1 flex-col">
+              <div className="flex min-w-0 flex-1 flex-col">
                 <header className="sticky top-0 z-20 flex h-14 items-center gap-3 border-b border-border/60 bg-background/80 px-4 backdrop-blur">
                   <SidebarTrigger className="-ml-1" />
                   <div className="ml-2">

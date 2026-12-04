@@ -34,8 +34,8 @@ export const BRAND = {
 
   // === Brand Assets (relative paths) ===
   assets: {
-    logoHorizontal: "/assets/brand/bitlogic-logo-horizontal.svg",
-    logoIcon: "/assets/brand/bitlogic-logo-icon.svg",
+    logoHorizontal: "/assets/brand/cgs-logo.png",
+    logoIcon: "/assets/brand/cgs-icon.png",
     favicon: "/favicon.ico",
   },
 
